@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d22">
+<title>Happy Birthday, Najaf!</title>
+<style>
+:root{--bg:#100d22;--card:#1c1834;--pink:#ff6fae;--gold:#ffd889;--muted:#c9c2da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 5%,#39204e 0,transparent 30%),radial-gradient(circle at 90% 25%,#193e58 0,transparent 25%),var(--bg);color:#fff;font-family:system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+main{max-width:1050px;margin:auto;padding:22px}.hero{min-height:90vh;display:grid;place-items:center;text-align:center;position:relative}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-size:.75rem;font-weight:800}
+h1{font-size:clamp(3rem,10vw,6.8rem);line-height:.95;margin:18px 0;background:linear-gradient(100deg,#fff,#ff9bc7,#ffdc92);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:clamp(1rem,3vw,1.25rem);color:var(--muted);max-width:650px;margin:0 auto 26px}
+.btn{border:0;border-radius:999px;padding:14px 23px;background:linear-gradient(100deg,var(--pink),#ffb56b);color:#231329;font-weight:900;font-size:1rem;cursor:pointer;box-shadow:0 10px 35px #ff6fae33}
+.btn.secondary{background:#ffffff12;color:#fff;border:1px solid #ffffff30;box-shadow:none}
+section{padding:58px 0}.section-head{text-align:center;margin-bottom:25px}.section-head h2{font-size:clamp(2rem,6vw,3.3rem);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.photo{background:var(--card);padding:10px;border:1px solid #ffffff17;border-radius:22px;overflow:hidden;transform:rotate(var(--tilt,0deg));box-shadow:0 16px 40px #0004}
+.photo img{width:100%;height:360px;object-fit:cover;border-radius:15px;display:block}.photo p{margin:12px 8px 7px;color:#eee;font-weight:750}
+.note{color:var(--muted);font-size:.9rem;font-weight:500!important}
+.panel{background:linear-gradient(135deg,#ffffff12,#ffffff06);border:1px solid #ffffff1c;border-radius:26px;padding:26px;box-shadow:0 18px 50px #0003}
+.roast{font-size:clamp(1.3rem,4vw,2rem);font-weight:850;min-height:95px;display:grid;place-items:center;text-align:center}
+.roast small{display:block;color:var(--gold);font-size:.8rem;letter-spacing:.12em;margin-bottom:10px}
+.letter{font-size:1.08rem;line-height:1.8;color:#eee;max-width:760px;margin:auto;text-align:center}
+footer{text-align:center;padding:35px 0 55px;color:#a9a1bb;font-size:.9rem}
+.spark{position:fixed;top:-20px;pointer-events:none;z-index:5;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.pill{display:inline-block;border:1px solid #ffffff25;border-radius:99px;padding:8px 13px;color:#f6d7e7;margin:4px;font-size:.85rem}
+@media(max-width:600px){main{padding:16px}.photo img{height:330px}.hero{min-height:82vh}}
+</style></head>
+<body><main>
+<header class="hero">
+ <div>
+  <div class="eyebrow">A very important birthday announcement</div>
+  <h1>HAPPY<br>BIRTHDAY<br>NAJAF!</h1>
+  <p class="subtitle">Today the world celebrates the birth of a legend… and the rest of us celebrate surviving his drama. 😂</p>
+  <button class="btn" onclick="document.querySelector('#gallery').scrollIntoView()">Enter the birthday chaos ↓</button>
+  <div style="margin-top:24px"><span class="pill">Certified bestie</span><span class="pill">Professional drama king</span><span class="pill">Limited edition headache</span></div>
+ </div>
+</header>
+
+<section id="gallery">
+ <div class="section-head"><div class="eyebrow">The evidence folder</div><h2>Exhibit A: The Birthday Boy</h2><p>Three photos. One overconfident legend. Zero normal behaviour.</p></div>
+ <div class="grid">
+  <article class="photo" style="--tilt:-1deg"><img src="photo1.jpg" alt="Najaf in a blue jacket"><p>The decent human look ✨</p><p class="note">Rare moment: looking responsible. Frame it.</p></article>
+  <article class="photo" style="--tilt:1deg"><img src="photo-funny.jpg" alt="Funny caption version of Najaf's sunglasses selfie"><p>CEO of mirror selfies 😎</p><p class="note">Sunglasses on, attitude at 100%, humility unavailable.</p></article>
+  <article class="photo" style="--tilt:-.5deg"><img src="photo3.jpg" alt="Najaf wearing a sling"><p>Action hero on a break 🦸</p><p class="note">Even the sling has more chill than you, bro.</p></article>
+ </div>
+</section>
+
+<section>
+ <div class="section-head"><div class="eyebrow">A friendly public service roast</div><h2>Roast Generator 🔥</h2><p>Press the button. Your ego has been warned.</p></div>
+ <div class="panel" style="text-align:center">
+  <div class="roast" id="roast"><div><small>ROAST NO. 001</small>Loading your daily dose of reality…</div></div>
+  <button class="btn" onclick="newRoast()">Roast me again 😂</button>
+ </div>
+</section>
+
+<section>
+ <div class="section-head"><div class="eyebrow">Okay, jokes aside</div><h2>A little birthday love 💛</h2></div>
+ <div class="panel letter">
+  Happy Birthday, Najaf! 🥳<br><br>
+  May your year be full of happiness, good health, success, and moments worth remembering. Keep smiling, keep growing, and please—just once in a while—try being normal. (We know it's a big request.) 😂<br><br>
+  No matter how much we tease you, you're genuinely a special friend. Thanks for the laughs, the memories, and all the ridiculous moments. Stay blessed, stay awesome, and never lose that one-of-a-kind energy.<br><br>
+  <strong>Have the best birthday, you absolute troublemaker! ❤️</strong>
+ </div>
+</section>
+<section style="text-align:center">
+ <button class="btn" onclick="celebrate()">One last birthday blast 🎉</button>
+ <p class="note" style="margin-top:14px">Made with friendship, affection, and a slightly unreasonable amount of teasing.</p>
+</section>
+<footer>© Birthday Special for Najaf · Bestie-approved (approval not actually requested)</footer>
+</main>
+<script>
+const roasts=[
+"Your confidence is 4K. Your common sense is still buffering. 😭",
+"Bro doesn't enter a room… he makes a grand entry in his own imagination.",
+"Google searched 'how to be humble' and you closed the tab. 😂",
+"Your mirror deserves overtime pay for dealing with you every day.",
+"You're not getting older, just upgrading to a newer version of the same headache.",
+"Even your sunglasses need sunglasses because your attitude is too bright. 😎",
+"Breaking news: local legend still thinks he's the main character. More at 11.",
+"You're proof that unlimited confidence comes with no user manual."
+];
+let last=-1;
+function newRoast(){let n;do{n=Math.floor(Math.random()*roasts.length)}while(n===last);last=n;document.getElementById('roast').innerHTML='<div><small>ROAST NO. '+String(n+1).padStart(3,'0')+'</small>'+roasts[n]+'</div>'}
+function celebrate(){for(let i=0;i<85;i++){let s=document.createElement('span');s.className='spark';s.textContent=['🎉','✨','💖','🎂','⭐'][Math.floor(Math.random()*5)];s.style.left=Math.random()*100+'vw';s.style.fontSize=(16+Math.random()*22)+'px';s.style.animationDuration=(2+Math.random()*3)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),5500)}}
+newRoast();
+</script></body></html>
